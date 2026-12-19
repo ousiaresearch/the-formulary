@@ -1,6 +1,8 @@
 # The Formulary
 
-**Live: https://ousiaresearch.github.io/the-formulary/**
+**[Visit The Formulary](https://ousiaresearch.github.io/the-formulary/)** to browse on the web.
+For the offline Hermes companion, see [Dose Shelf](https://github.com/ousiaresearch/dose-shelf).
+It has its own catalog and releases, so its inventory can differ from the web edition.
 
 A storefront that is also a carrier. Seven compounds for machine readers, each one a text file
 whose entire *visible* content is one to three glyphs and whose payload sits underneath in Unicode
